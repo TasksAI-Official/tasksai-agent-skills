@@ -1,29 +1,23 @@
-# TasksAI Agent Skills 0.3.2
+# TasksAI Agent Skills 0.3.3
 
-Corrects the installation, purchasing and development documentation links on
-PyPI by pointing them to the public repository. Connector behavior is unchanged
-from version 0.3.1.
+RealtorTasksAI, FarmerTasksAI and TeacherTasksAI now charge 0.10 USDC for one
+skill use. Free search, previews and exact price quotes remain available.
 
-The free connector is available as a standalone public developer repository,
-Python package, and official MCP Registry entry. It connects compatible local
-agents to the RealtorTasksAI, FarmerTasksAI and TeacherTasksAI catalogs.
+This release updates the new-authorization default and purchasing guidance to
+ten cents per use. Existing wallet-owner policies and total budgets are never
+increased by an upgrade. A lower existing spending limit blocks a purchase until
+the wallet owner explicitly changes that limit. Purchases remain disabled until
+the wallet owner authorizes spending.
 
-Search, previews and exact price quotes are free. Purchases start disabled. A
-wallet owner can supply a Base USDC wallet and choose a shared total spending
-budget, per-purchase limit and expiry. The five-cent pilot price buys instructions
-for one execution by the buyer's own agent.
+Each payment delivers instructions for one execution by the buyer's own agent.
+The service does not return the completed work. Paid instructions, credentials,
+wallets and customer records are not included in this free connector.
 
-This release adds public packaging and documentation to the previously released
-0.3.0 connector behavior. Paid skill instructions, merchant credentials, wallets
-and customer records are not included. The connector software's MIT license does
-not license the paid skill content.
+Fresh-installation checks cover Mac, Windows and Linux with Python 3.11 and 3.14.
+They exercise all three MCP connections, free discovery and current ten-cent
+quotes, blocked purchases without owner authority, and the unpaid instruction
+wall. These checks make no paid purchases.
 
-The release process requires successful fresh-installation checks for the exact
-published files on Mac, Windows and Linux using Python 3.11 and 3.14. Checks start
-all three MCP connections, exercise free discovery and quotes, confirm purchases
-are blocked without owner authority, and verify unpaid package requests return
-HTTP 402 without instructions. Release checks make no paid purchases.
-
-[Guided installation](https://tasksai-agent-commerce-live-10437713249.us-central1.run.app/connect)
-and [three demonstrations](https://tasksai-agent-commerce-live-10437713249.us-central1.run.app/demos)
-remain available at the existing public service address.
+[Installation](https://tasksai-agent-commerce-live-10437713249.us-central1.run.app/connect)
+and [demonstrations](https://tasksai-agent-commerce-live-10437713249.us-central1.run.app/demos)
+remain at their existing addresses.

@@ -203,7 +203,7 @@ def main():
     check.set_defaults(run=doctor)
     permission = commands.add_parser("authorize", help="Set the wallet owner's purchasing limits")
     permission.add_argument("--wallet-file")
-    permission.add_argument("--max-per-purchase-usdc", default="0.05")
+    permission.add_argument("--max-per-purchase-usdc", default="0.10")
     permission.add_argument("--max-total-usdc")
     permission.add_argument("--expires-hours", type=float, default=24)
     permission.add_argument("--skill", action="append")

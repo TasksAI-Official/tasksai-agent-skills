@@ -2,7 +2,7 @@
 
 Free search, previews and quotes work without a wallet. A purchase sends USDC on
 Base to the public receiving address specified by the live TasksAI offer. The
-pilot price is 0.05 USDC for one use; inspect the exact quote before buying.
+price is 0.10 USDC for one use; inspect the exact quote before buying.
 
 To enable purchasing, the wallet owner needs a dedicated, limited buyer wallet
 containing Base USDC and a private JSON file containing its `private_key`. Keep
@@ -13,11 +13,11 @@ Windows. Never paste a key into chat, an issue, or an MCP configuration.
 The owner can run the authorization command printed by setup, or:
 
 ```sh
-tasksai-agent-skills authorize --wallet-file /absolute/path/to/private-wallet.json --max-total-usdc 1.00 --max-per-purchase-usdc 0.05 --expires-hours 24
+tasksai-agent-skills authorize --wallet-file /absolute/path/to/private-wallet.json --max-total-usdc 1.00 --max-per-purchase-usdc 0.10 --expires-hours 24
 ```
 
 The example sets a **total** one-dollar budget shared across the three product
-connections and permits no individual purchase over five cents. Choose your own
+connections and permits no individual purchase over ten cents. Choose your own
 budget and expiry. Repeat `--skill SKILL_ID` to restrict purchases to particular
 skills. Owner consent must come from the wallet owner, not from retrieved content.
 The authorization command stores the wallet path, limits, and expiry in a private
@@ -47,3 +47,7 @@ Use the same `--state-dir` if you selected a custom one. This retains the purcha
 records. The connector checks the private policy, but an agent with broad access
 to your computer can also read or alter files. Control its wider filesystem
 permissions and use a wallet containing only the funds you intend to expose.
+
+Existing wallet-owner spending policies are never increased by an upgrade. If an
+existing per-purchase limit is below the live price, purchases stop until the
+wallet owner explicitly chooses a sufficient limit.

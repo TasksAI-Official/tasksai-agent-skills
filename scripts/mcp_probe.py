@@ -49,7 +49,7 @@ async def main():
                 preview = value(await session.call_tool("inspect_skill", {"skill_id": skill}))
                 quote = value(await session.call_tool("quote_skill", {"skill_id": skill}))
                 assert quote["payment_made"] is False
-                assert quote["offer"]["price"]["atomic_amount"] == "50000"
+                assert quote["offer"]["price"]["atomic_amount"] == "100000"
                 assert not protected_keys(preview)
                 assert not protected_keys(matches)
                 denied = await session.call_tool("purchase_skill", {"quote_id": quote["quote_id"]})

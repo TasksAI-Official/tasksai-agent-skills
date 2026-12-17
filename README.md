@@ -2,8 +2,10 @@
 
 Free local MCP connector for **RealtorTasksAI, FarmerTasksAI and TeacherTasksAI**.
 Search skill descriptions and inspect exact prices for free. When its owner has
-enabled purchasing, an agent can pay the **5-cent pilot price for one use of one
+enabled purchasing, an agent can pay **0.10 USDC (10 cents) for one use of one
 skill**, receive the instructions, and perform the task in the buyer's workspace.
+This price applies to all **535 skills**: 175 RealtorTasksAI, 193 FarmerTasksAI
+and 167 TeacherTasksAI skills. Inspect the live quote before purchasing.
 
 <!-- mcp-name: io.github.TasksAI-Official/tasksai-agent-skills -->
 
@@ -90,9 +92,10 @@ new purchase. The exact quote controls the amount paid.
 ## See what the agent creates
 
 [Three recorded demonstrations](https://tasksai-agent-commerce-live-10437713249.us-central1.run.app/demos)
-show free discovery, a real five-cent payment, instruction delivery, and the
-buyer's agent creating a Word document or Excel workbook. These are fictional
-operator-funded demonstrations, not customer testimonials.
+show free discovery, instruction delivery, and the buyer's agent creating a Word
+document or Excel workbook. The recordings show real payments at the earlier
+five-cent price; the current price is **0.10 USDC (10 cents) per skill use**.
+These are fictional operator-funded demonstrations, not customer testimonials.
 
 ## What is public
 
